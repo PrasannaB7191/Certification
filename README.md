@@ -1,2 +1,3 @@
-Create this repo to store all the Assignments related to Advanced Program In Applied DA & Gen AI Program (Batch 04).
-Created independent branch's for each assignments.
+This branch will have documents related to :
+Assignment 1.1: AI Stock Market Assistant (LangChain + LangGraph)
+Assignment 1.2: RAG-Based Intelligent Document Assistant (LangChain + LlamaIndex)
