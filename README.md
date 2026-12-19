@@ -10,7 +10,7 @@ so you can validate the application without an API key or paid model call.
   offline evaluation, optional live call, and conclusions.
 - `app.py` - interactive Streamlit deployment.
 - `chatbot.py` - shared LangChain logic, prompt, and conversation handling.
-- `tests/test_chatbot.py` - deterministic tests that use a fake model.
+- `test_chatbot.py` - deterministic tests that use a fake model.
 - `report.pdf` - project overview, architecture, workflow, evaluation, captured
   app screenshot, limitations, and future improvements.
 - `app_screenshot.png` - screenshot captured from the locally running Streamlit
