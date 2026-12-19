@@ -1,0 +1,5 @@
+streamlit>=1.38,<2
+langchain>=0.3,<2
+langchain-openai>=0.3,<2
+python-dotenv>=1.0,<2
+ipykernel>=6.29,<8
